@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-26T16:00:50.075Z",
+  "updatedAt": "2026-12-26T20:38:51.665Z",
   "data": [
-    {
-      "dimensions": {
-        "datetime": "2026-12-01T08:23:52Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 60
-      }
-    },
     {
       "dimensions": {
         "datetime": "2026-12-04T03:52:50Z",
@@ -29,6 +19,16 @@
       "sum": {
         "errors": 0,
         "requests": 40
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-01T08:23:52Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 60
       }
     },
     {
@@ -303,22 +303,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-05T17:41:36Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 50
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-20T22:11:03Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-05T17:41:36Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 50
       }
     },
     {
@@ -353,7 +353,27 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T16:36:43Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-05T09:56:01Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-19T17:42:50Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -369,16 +389,6 @@
       "sum": {
         "errors": 0,
         "requests": 40
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-12-19T17:42:50Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -473,6 +483,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T16:57:44Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-06T13:30:27Z",
         "scriptName": "emby-proxy"
       },
@@ -483,7 +503,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-01T21:11:24Z",
+        "datetime": "2026-11-26T22:37:16Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -493,7 +513,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-26T22:37:16Z",
+        "datetime": "2026-12-01T21:11:24Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -673,12 +693,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-11T21:02:38Z",
+        "datetime": "2026-11-27T12:58:07Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
-        "requests": 10
+        "requests": 40
       }
     },
     {
@@ -693,12 +713,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-27T12:58:07Z",
+        "datetime": "2026-12-11T21:02:38Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
-        "requests": 40
+        "requests": 10
       }
     },
     {
@@ -1073,6 +1093,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-16T01:15:57Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-17T18:08:50Z",
         "scriptName": "emby-proxy"
       },
@@ -1089,16 +1119,6 @@
       "sum": {
         "errors": 0,
         "requests": 90
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-12-16T01:15:57Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -1353,22 +1373,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-27T15:12:33Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 40
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-17T11:14:29Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-27T15:12:33Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 40
       }
     },
     {
@@ -1633,22 +1653,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-03T16:40:59Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-14T20:34:06Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 40
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-03T16:40:59Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -1973,7 +1993,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-06T05:22:52Z",
+        "datetime": "2026-12-05T17:41:46Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -1983,7 +2003,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-05T17:41:46Z",
+        "datetime": "2026-12-06T05:22:52Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -2203,6 +2223,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T16:57:45Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-28T15:19:19Z",
         "scriptName": "emby-proxy"
       },
@@ -2273,7 +2303,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-13T11:06:31Z",
+        "datetime": "2026-12-20T04:33:07Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -2283,7 +2313,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-20T04:33:07Z",
+        "datetime": "2026-12-13T11:06:31Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -2643,22 +2673,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-01T13:08:22Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-28T09:09:25Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-01T13:08:22Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -2753,22 +2783,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-08T19:40:39Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-07T12:42:41Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-08T19:40:39Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -2789,6 +2819,16 @@
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T17:17:35Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -2853,22 +2893,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-18T10:52:03Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-08T19:40:40Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 50
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-18T10:52:03Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -3523,12 +3563,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-17T07:09:43Z",
+        "datetime": "2026-12-17T05:20:35Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
-        "requests": 10
+        "requests": 220
       }
     },
     {
@@ -3543,12 +3583,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-17T05:20:35Z",
+        "datetime": "2026-12-17T07:09:43Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
-        "requests": 220
+        "requests": 10
       }
     },
     {
@@ -3753,16 +3793,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-05T18:15:54Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 50
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-18T06:33:35Z",
         "scriptName": "emby-proxy"
       },
@@ -3773,12 +3803,32 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-05T18:15:54Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 50
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-27T13:03:30Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T16:57:33Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 40
       }
     },
     {
@@ -3843,16 +3893,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-16T05:37:33Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-15T18:30:16Z",
         "scriptName": "emby-proxy"
       },
@@ -3863,7 +3903,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-20T06:19:43Z",
+        "datetime": "2026-12-16T05:37:33Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -3879,6 +3919,16 @@
       "sum": {
         "errors": 0,
         "requests": 40
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-20T06:19:43Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -4233,7 +4283,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-22T21:55:45Z",
+        "datetime": "2026-11-27T01:30:45Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -4243,7 +4293,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-27T01:30:45Z",
+        "datetime": "2026-12-22T21:55:45Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -4273,22 +4323,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-25T10:39:46Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 130
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-04T16:52:02Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-25T10:39:46Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 130
       }
     },
     {
@@ -4463,22 +4513,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-04T17:29:47Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-29T02:58:12Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-04T17:29:47Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -4883,7 +4933,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-30T00:52:13Z",
+        "datetime": "2026-12-13T11:52:29Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -4903,7 +4953,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-13T11:52:29Z",
+        "datetime": "2026-11-30T00:52:13Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -5233,6 +5283,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-25T10:39:50Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-28T09:45:08Z",
         "scriptName": "emby-proxy"
       },
@@ -5243,12 +5303,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-25T10:39:50Z",
+        "datetime": "2026-12-05T18:31:10Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
-        "requests": 20
+        "requests": 10
       }
     },
     {
@@ -5273,17 +5333,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-05T18:31:10Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-29T01:43:24Z",
+        "datetime": "2026-12-22T22:39:34Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -5303,7 +5353,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-22T22:39:34Z",
+        "datetime": "2026-11-29T01:43:24Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -5433,6 +5483,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T16:37:42Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-28T07:17:14Z",
         "scriptName": "emby-proxy"
       },
@@ -5493,12 +5553,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-05T17:32:39Z",
+        "datetime": "2026-11-28T10:25:05Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
-        "requests": 40
+        "requests": 20
       }
     },
     {
@@ -5513,12 +5573,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T10:25:05Z",
+        "datetime": "2026-11-29T15:34:19Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
-        "requests": 20
+        "requests": 10
       }
     },
     {
@@ -5533,12 +5593,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-29T15:34:19Z",
+        "datetime": "2026-12-05T17:32:39Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
-        "requests": 10
+        "requests": 40
       }
     },
     {
@@ -5723,6 +5783,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T16:17:33Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-03T00:21:41Z",
         "scriptName": "emby-proxy"
       },
@@ -5793,22 +5863,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-27T14:57:57Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-14T16:46:12Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-27T14:57:57Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -5984,6 +6054,16 @@
     {
       "dimensions": {
         "datetime": "2026-12-04T17:30:28Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T16:38:11Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -6853,22 +6933,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-11T09:08:52Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-22T02:32:51Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-11T09:08:52Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -7093,12 +7173,12 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-26T18:01:29Z",
+        "datetime": "2026-12-06T20:46:39Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
-        "requests": 20
+        "requests": 30
       }
     },
     {
@@ -7109,16 +7189,6 @@
       "sum": {
         "errors": 0,
         "requests": 110
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-12-06T20:46:39Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
       }
     },
     {
@@ -7693,22 +7763,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T23:24:49Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 40
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-28T04:30:14Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-28T23:24:49Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 40
       }
     },
     {
@@ -7813,22 +7883,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-05T18:15:38Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-11T16:30:39Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-05T18:15:38Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -8923,22 +8993,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-02T23:51:00Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 130
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-06T20:46:35Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-02T23:51:00Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 130
       }
     },
     {
@@ -8969,6 +9039,16 @@
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T16:31:56Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -10233,7 +10313,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-03T16:26:10Z",
+        "datetime": "2026-12-01T12:49:04Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -10243,7 +10323,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-01T12:49:04Z",
+        "datetime": "2026-12-03T16:26:10Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -10433,22 +10513,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-13T12:42:00Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-18T04:14:53Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-13T12:42:00Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -10643,22 +10723,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T05:43:56Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 60
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-17T19:05:14Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-28T05:43:56Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 60
       }
     },
     {
@@ -10683,16 +10763,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-13T22:48:24Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-13T14:39:13Z",
         "scriptName": "emby-proxy"
       },
@@ -10703,7 +10773,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-26T17:19:15Z",
+        "datetime": "2026-12-13T22:48:24Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -11093,6 +11163,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T17:02:14Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-27T17:55:39Z",
         "scriptName": "emby-proxy"
       },
@@ -11293,7 +11373,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-05T17:57:47Z",
+        "datetime": "2026-12-06T22:10:34Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -11303,7 +11383,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-06T22:10:34Z",
+        "datetime": "2026-12-05T17:57:47Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -12093,7 +12173,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-15T08:54:27Z",
+        "datetime": "2026-12-17T19:00:09Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -12103,7 +12183,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-17T19:00:09Z",
+        "datetime": "2026-12-15T08:54:27Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -12123,7 +12203,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-06T09:19:44Z",
+        "datetime": "2026-11-27T15:12:28Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -12133,7 +12213,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-27T15:12:28Z",
+        "datetime": "2026-12-06T09:19:44Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -12303,7 +12383,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-06T02:34:50Z",
+        "datetime": "2026-12-20T22:05:14Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -12323,7 +12403,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-20T22:05:14Z",
+        "datetime": "2026-12-06T02:34:50Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -12483,22 +12563,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-27T04:17:29Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-28T05:43:37Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 100
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-27T04:17:29Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -12649,6 +12729,16 @@
       "sum": {
         "errors": 0,
         "requests": 240
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T17:58:15Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -13173,22 +13263,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-20T22:07:45Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-02T23:50:58Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 90
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-20T22:07:45Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -13523,22 +13613,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-19T08:50:28Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-01T16:44:28Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-19T08:50:28Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -14663,7 +14753,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-10T11:58:47Z",
+        "datetime": "2026-12-02T02:41:57Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -14673,7 +14763,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-02T02:41:57Z",
+        "datetime": "2026-12-10T11:58:47Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -14923,7 +15013,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-03T17:37:47Z",
+        "datetime": "2026-12-17T13:40:32Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -14933,7 +15023,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-17T13:40:32Z",
+        "datetime": "2026-12-03T17:37:47Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -14964,16 +15054,6 @@
     {
       "dimensions": {
         "datetime": "2026-12-05T17:47:23Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-26T16:13:19Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -15403,6 +15483,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T16:31:51Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-13T12:42:27Z",
         "scriptName": "emby-proxy"
       },
@@ -15443,22 +15533,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-27T23:42:29Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-01T13:06:45Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-27T23:42:29Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -15723,22 +15813,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-11T11:03:58Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-03T16:33:32Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 50
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-11T11:03:58Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -15803,16 +15893,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-16T14:41:53Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-29T02:58:09Z",
         "scriptName": "emby-proxy"
       },
@@ -15823,7 +15903,27 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-16T14:41:53Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-23T17:15:38Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-03T16:37:11Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -15849,16 +15949,6 @@
       "sum": {
         "errors": 0,
         "requests": 30
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-12-03T16:37:11Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -16053,22 +16143,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-30T13:05:04Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-01T21:11:40Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-30T13:05:04Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -16084,6 +16174,16 @@
     {
       "dimensions": {
         "datetime": "2026-11-30T13:05:16Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T16:31:50Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -16303,22 +16403,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-05T18:05:49Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 60
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-07T10:54:29Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-05T18:05:49Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 60
       }
     },
     {
@@ -16813,22 +16913,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-05T18:05:47Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 40
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-30T07:26:07Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-05T18:05:47Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 40
       }
     },
     {
@@ -16923,22 +17023,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T05:43:49Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 200
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-06T15:43:55Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-28T05:43:49Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 200
       }
     },
     {
@@ -17313,6 +17413,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T16:40:27Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-18T08:04:47Z",
         "scriptName": "emby-proxy"
       },
@@ -17563,22 +17673,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T11:57:23Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 30
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-01T01:22:40Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-28T11:57:23Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 30
       }
     },
     {
@@ -17993,22 +18103,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-17T02:37:39Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-25T10:39:51Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-17T02:37:39Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -18113,22 +18223,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-03T16:33:45Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 100
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-22T00:42:54Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-03T16:33:45Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 100
       }
     },
     {
@@ -18423,6 +18533,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T16:26:33Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 100
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-11-27T11:51:07Z",
         "scriptName": "emby-proxy"
       },
@@ -18493,7 +18613,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-11T20:35:28Z",
+        "datetime": "2026-12-25T06:50:31Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -18503,7 +18623,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-25T06:50:31Z",
+        "datetime": "2026-12-11T20:35:28Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -18613,6 +18733,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-14T13:47:10Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-13T23:22:53Z",
         "scriptName": "emby-proxy"
       },
@@ -18629,16 +18759,6 @@
       "sum": {
         "errors": 0,
         "requests": 20
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-12-14T13:47:10Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
       }
     },
     {
@@ -20433,22 +20553,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-08T07:14:41Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 110
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-06T10:32:23Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-08T07:14:41Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 110
       }
     },
     {
@@ -20463,7 +20583,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-13T12:19:33Z",
+        "datetime": "2026-11-28T10:23:38Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -20473,7 +20593,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T10:23:38Z",
+        "datetime": "2026-12-13T12:19:33Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -20563,22 +20683,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-06T00:29:12Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-18T13:23:10Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-06T00:29:12Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -20754,6 +20874,16 @@
     {
       "dimensions": {
         "datetime": "2026-12-15T04:14:51Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T16:57:28Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -21013,22 +21143,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-22T18:48:18Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-22T00:42:45Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 40
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-22T18:48:18Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
       }
     },
     {
@@ -21179,6 +21309,16 @@
       "sum": {
         "errors": 0,
         "requests": 40
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T16:36:53Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -21433,6 +21573,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T16:37:52Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-18T11:36:39Z",
         "scriptName": "emby-proxy"
       },
@@ -21443,22 +21593,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-05T18:30:57Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 80
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-11-28T06:36:26Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-05T18:30:57Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 80
       }
     },
     {
@@ -22203,6 +22353,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T16:17:34Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-05T18:15:46Z",
         "scriptName": "emby-proxy"
       },
@@ -22493,6 +22653,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T16:17:31Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-04T17:30:25Z",
         "scriptName": "emby-proxy"
       },
@@ -22693,6 +22863,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-01T15:17:54Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-01T08:24:08Z",
         "scriptName": "emby-proxy"
       },
@@ -22704,16 +22884,6 @@
     {
       "dimensions": {
         "datetime": "2026-11-29T04:08:07Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-12-01T15:17:54Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -23313,7 +23483,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-20T22:08:35Z",
+        "datetime": "2026-11-29T02:58:03Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -23323,7 +23493,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-29T02:58:03Z",
+        "datetime": "2026-12-20T22:08:35Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -23883,22 +24053,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-04T17:30:21Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 50
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-18T15:03:43Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-04T17:30:21Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 50
       }
     },
     {
@@ -23923,22 +24093,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-27T15:12:41Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-14T03:15:39Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-27T15:12:41Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -24193,6 +24363,16 @@
     },
     {
       "dimensions": {
+        "datetime": "2026-12-26T17:58:48Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
+      }
+    },
+    {
+      "dimensions": {
         "datetime": "2026-12-07T21:45:45Z",
         "scriptName": "emby-proxy"
       },
@@ -24433,7 +24613,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-19T02:29:50Z",
+        "datetime": "2026-12-11T20:32:43Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -24443,7 +24623,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-11T20:32:43Z",
+        "datetime": "2026-12-19T02:29:50Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -24683,22 +24863,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-28T05:44:17Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 100
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-10T07:16:47Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-11-28T05:44:17Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 100
       }
     },
     {
@@ -24873,22 +25053,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-23T22:47:15Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 40
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-03T02:20:25Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 10
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-23T22:47:15Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 40
       }
     },
     {
@@ -25284,6 +25464,16 @@
     {
       "dimensions": {
         "datetime": "2026-12-01T08:23:54Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 50
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T16:57:25Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -26673,7 +26863,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-03T16:26:24Z",
+        "datetime": "2026-11-30T07:42:07Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -26693,7 +26883,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-30T07:42:07Z",
+        "datetime": "2026-12-03T16:26:24Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -26783,22 +26973,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-01T13:10:22Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-23T06:57:41Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 40
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-01T13:10:22Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -27453,22 +27643,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-04T11:59:51Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-03T00:08:43Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-04T11:59:51Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -27533,7 +27723,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-11T18:05:05Z",
+        "datetime": "2026-11-29T01:34:59Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -27543,7 +27733,7 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-11-29T01:34:59Z",
+        "datetime": "2026-12-11T18:05:05Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -27879,6 +28069,16 @@
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T16:57:22Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 50
       }
     },
     {
@@ -28243,22 +28443,22 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-15T12:32:02Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 10
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-22T05:03:43Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
         "errors": 0,
         "requests": 30
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-15T12:32:02Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 10
       }
     },
     {
@@ -28583,16 +28783,6 @@
     },
     {
       "dimensions": {
-        "datetime": "2026-12-26T10:02:30Z",
-        "scriptName": "emby-proxy"
-      },
-      "sum": {
-        "errors": 0,
-        "requests": 20
-      }
-    },
-    {
-      "dimensions": {
         "datetime": "2026-12-19T08:59:52Z",
         "scriptName": "emby-proxy"
       },
@@ -28604,6 +28794,16 @@
     {
       "dimensions": {
         "datetime": "2026-11-30T09:46:34Z",
+        "scriptName": "emby-proxy"
+      },
+      "sum": {
+        "errors": 0,
+        "requests": 20
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T10:02:30Z",
         "scriptName": "emby-proxy"
       },
       "sum": {
@@ -28683,38 +28883,6 @@
     }
   ],
   "traffic": [
-    {
-      "dimensions": {
-        "datetime": "2026-11-21T17:00:00Z"
-      },
-      "sum": {
-        "edgeResponseBytes": 7206
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-21T18:00:00Z"
-      },
-      "sum": {
-        "edgeResponseBytes": 6539
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-21T19:00:00Z"
-      },
-      "sum": {
-        "edgeResponseBytes": 31259
-      }
-    },
-    {
-      "dimensions": {
-        "datetime": "2026-11-21T20:00:00Z"
-      },
-      "sum": {
-        "edgeResponseBytes": 46301
-      }
-    },
     {
       "dimensions": {
         "datetime": "2026-11-21T21:00:00Z"
@@ -35105,6 +35273,38 @@
       },
       "sum": {
         "edgeResponseBytes": 20313
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T16:00:00Z"
+      },
+      "sum": {
+        "edgeResponseBytes": 3053736
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T17:00:00Z"
+      },
+      "sum": {
+        "edgeResponseBytes": 166504
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T18:00:00Z"
+      },
+      "sum": {
+        "edgeResponseBytes": 32640
+      }
+    },
+    {
+      "dimensions": {
+        "datetime": "2026-12-26T19:00:00Z"
+      },
+      "sum": {
+        "edgeResponseBytes": 13267
       }
     }
   ]
